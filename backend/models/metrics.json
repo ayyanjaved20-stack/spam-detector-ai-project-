@@ -1,0 +1,48 @@
+{
+  "trained": true,
+  "model": "TF-IDF + Logistic Regression",
+  "threshold": 0.6,
+  "rows_raw": 4029,
+  "rows_total": 4029,
+  "rows_train": 6715,
+  "rows_test": 806,
+  "sources": {
+    "email": 2158,
+    "sms": 1871
+  },
+  "labels": {
+    "ham": 2134,
+    "spam": 1895
+  },
+  "accuracy": 0.8375,
+  "spam_precision": 0.9526,
+  "spam_recall": 0.6887,
+  "spam_f1": 0.7994,
+  "ham_precision": 0.7782,
+  "confusion_matrix": {
+    "labels": [
+      "ham",
+      "spam"
+    ],
+    "values": [
+      [
+        414,
+        13
+      ],
+      [
+        118,
+        261
+      ]
+    ]
+  },
+  "per_source": {
+    "email": {
+      "n": 449,
+      "accuracy": 0.7261
+    },
+    "sms": {
+      "n": 357,
+      "accuracy": 0.9776
+    }
+  }
+}
